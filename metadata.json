@@ -1,0 +1,6 @@
+{
+  "name": "GetRegister",
+  "description": "AI-powered microcontroller datasheet and register table parser that extracts memory addresses, offsets, and bitmasks into production-ready bare-metal C header files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
